@@ -1,12 +1,12 @@
 {
   "reed": {
     "name": "Reed",
-    "lastRun": "2026-11-23T04:18:17.033Z",
-    "lastOk": "2026-11-23",
-    "pages": 206,
-    "found": 5515,
+    "lastRun": "2026-11-24T04:10:16.202Z",
+    "lastOk": "2026-11-24",
+    "pages": 210,
+    "found": 5631,
     "status": "ok",
-    "new": 792
+    "new": 4217
   },
   "workhub": {
     "name": "GOV.UK Work Hub",
@@ -19,16 +19,16 @@
   },
   "nhs": {
     "name": "NHS Jobs",
-    "lastRun": "2026-11-23T04:18:17.033Z",
-    "lastOk": "2026-11-23",
-    "pages": 126,
-    "found": 1260,
+    "lastRun": "2026-11-24T04:10:16.202Z",
+    "lastOk": "2026-11-24",
+    "pages": 120,
+    "found": 1200,
     "status": "ok",
-    "new": 10
+    "new": 1099
   },
   "charityjob": {
     "name": "CharityJob",
-    "lastRun": "2026-11-23T04:18:17.033Z",
+    "lastRun": "2026-11-24T04:10:16.202Z",
     "lastOk": "2026-11-09",
     "pages": 0,
     "found": 0,
@@ -38,11 +38,12 @@
   },
   "jobsacuk": {
     "name": "jobs.ac.uk",
-    "lastRun": "2026-11-23T04:18:17.033Z",
+    "lastRun": "2026-11-24T04:10:16.202Z",
     "lastOk": "2026-11-23",
-    "pages": 104,
-    "found": 2558,
-    "status": "ok",
+    "pages": 0,
+    "found": 0,
+    "status": "error",
+    "error": "failed after 4 attempts: HTTP 500 (https://www.jobs.ac.uk/search/?sortOrder=1&pageSize=25&startIndex=1)",
     "new": 0
   },
   "simplyhired": {
@@ -56,11 +57,11 @@
   },
   "teachingvacancies": {
     "name": "Teaching Vacancies",
-    "lastRun": "2026-11-23T04:18:17.033Z",
-    "lastOk": "2026-11-23",
-    "pages": 67,
-    "found": 6533,
+    "lastRun": "2026-11-24T04:10:16.202Z",
+    "lastOk": "2026-11-24",
+    "pages": 64,
+    "found": 6234,
     "status": "ok",
-    "new": 145
+    "new": 485
   }
 }
