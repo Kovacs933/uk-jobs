@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-14T19:14:33.049Z",
-  "today": "2026-12-14",
+  "updated": "2026-12-15T23:05:30.612Z",
+  "today": "2026-12-15",
   "ranges": [
     {
       "id": "7",
       "label": "Last 7 days",
-      "from": "2026-12-08",
-      "to": "2026-12-14",
-      "postings": 32068,
-      "titles": 12798
+      "from": "2026-12-09",
+      "to": "2026-12-15",
+      "postings": 30845,
+      "titles": 12045
     },
     {
       "id": "30",
       "label": "Last 30 days",
-      "from": "2026-11-15",
-      "to": "2026-12-14",
-      "postings": 143526,
-      "titles": 39436
+      "from": "2026-11-16",
+      "to": "2026-12-15",
+      "postings": 148355,
+      "titles": 40563
     },
     {
       "id": "90",
       "label": "Last 90 days",
-      "from": "2026-09-16",
-      "to": "2026-12-14",
-      "postings": 248625,
-      "titles": 62634
+      "from": "2026-09-17",
+      "to": "2026-12-15",
+      "postings": 254244,
+      "titles": 63672
     },
     {
       "id": "all",
       "label": "Everything collected",
       "from": "0000-00-00",
-      "to": "2026-12-14",
-      "postings": 249454,
-      "titles": 62773
+      "to": "2026-12-15",
+      "postings": 255143,
+      "titles": 63815
     }
   ],
   "sites": {
     "reed": {
       "name": "Reed",
-      "lastRun": "2026-12-14T19:12:50.526Z",
-      "lastOk": "2026-12-14",
-      "pages": 295,
-      "found": 7928,
+      "lastRun": "2026-12-15T23:03:43.998Z",
+      "lastOk": "2026-12-15",
+      "pages": 310,
+      "found": 8341,
       "status": "ok",
-      "new": 3070,
+      "new": 3872,
       "since": "2026-11-01"
     },
     "workhub": {
@@ -58,17 +58,17 @@
     },
     "nhs": {
       "name": "NHS Jobs",
-      "lastRun": "2026-12-14T19:12:50.526Z",
-      "lastOk": "2026-12-14",
-      "pages": 203,
-      "found": 2030,
+      "lastRun": "2026-12-15T23:03:43.998Z",
+      "lastOk": "2026-12-15",
+      "pages": 207,
+      "found": 2070,
       "status": "ok",
-      "new": 1029,
+      "new": 1007,
       "since": "2026-11-01"
     },
     "charityjob": {
       "name": "CharityJob",
-      "lastRun": "2026-12-14T19:12:50.526Z",
+      "lastRun": "2026-12-15T23:03:43.998Z",
       "lastOk": "2026-11-09",
       "pages": 0,
       "found": 0,
@@ -79,12 +79,12 @@
     },
     "jobsacuk": {
       "name": "jobs.ac.uk",
-      "lastRun": "2026-12-14T19:12:50.526Z",
-      "lastOk": "2026-12-14",
-      "pages": 102,
-      "found": 2507,
+      "lastRun": "2026-12-15T23:03:43.998Z",
+      "lastOk": "2026-12-15",
+      "pages": 104,
+      "found": 2572,
       "status": "ok",
-      "new": 139,
+      "new": 144,
       "since": "2026-11-01"
     },
     "simplyhired": {
@@ -99,12 +99,12 @@
     },
     "teachingvacancies": {
       "name": "Teaching Vacancies",
-      "lastRun": "2026-12-14T19:12:50.526Z",
-      "lastOk": "2026-12-14",
-      "pages": 55,
-      "found": 5367,
+      "lastRun": "2026-12-15T23:03:43.998Z",
+      "lastOk": "2026-12-15",
+      "pages": 60,
+      "found": 5828,
       "status": "ok",
-      "new": 523,
+      "new": 691,
       "since": "2026-11-01"
     }
   }
