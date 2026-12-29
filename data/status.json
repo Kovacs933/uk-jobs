@@ -1,12 +1,12 @@
 {
   "reed": {
     "name": "Reed",
-    "lastRun": "2026-12-28T11:27:45.205Z",
-    "lastOk": "2026-12-28",
-    "pages": 62,
-    "found": 1643,
+    "lastRun": "2026-12-29T10:56:36.271Z",
+    "lastOk": "2026-12-29",
+    "pages": 78,
+    "found": 2066,
     "status": "ok",
-    "new": 468
+    "new": 967
   },
   "workhub": {
     "name": "GOV.UK Work Hub",
@@ -19,16 +19,16 @@
   },
   "nhs": {
     "name": "NHS Jobs",
-    "lastRun": "2026-12-28T11:27:45.205Z",
-    "lastOk": "2026-12-28",
-    "pages": 9,
-    "found": 90,
+    "lastRun": "2026-12-29T10:56:36.271Z",
+    "lastOk": "2026-12-29",
+    "pages": 27,
+    "found": 270,
     "status": "ok",
-    "new": 1
+    "new": 182
   },
   "charityjob": {
     "name": "CharityJob",
-    "lastRun": "2026-12-28T11:27:45.205Z",
+    "lastRun": "2026-12-29T10:56:36.271Z",
     "lastOk": "2026-11-09",
     "pages": 0,
     "found": 0,
@@ -38,12 +38,12 @@
   },
   "jobsacuk": {
     "name": "jobs.ac.uk",
-    "lastRun": "2026-12-28T11:27:45.205Z",
-    "lastOk": "2026-12-28",
-    "pages": 127,
-    "found": 3142,
+    "lastRun": "2026-12-29T10:56:36.271Z",
+    "lastOk": "2026-12-29",
+    "pages": 126,
+    "found": 3121,
     "status": "ok",
-    "new": 0
+    "new": 2
   },
   "simplyhired": {
     "name": "SimplyHired",
@@ -56,11 +56,11 @@
   },
   "teachingvacancies": {
     "name": "Teaching Vacancies",
-    "lastRun": "2026-12-28T11:27:45.205Z",
-    "lastOk": "2026-12-28",
+    "lastRun": "2026-12-29T10:56:36.271Z",
+    "lastOk": "2026-12-29",
     "pages": 85,
-    "found": 8309,
+    "found": 8301,
     "status": "ok",
-    "new": 17
+    "new": 20
   }
 }
